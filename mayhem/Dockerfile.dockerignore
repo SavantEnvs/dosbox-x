@@ -1,0 +1,6 @@
+# Build-context pruning for mayhem/Dockerfile (BuildKit reads <Dockerfile>.dockerignore).
+# The full repo incl. .git goes into the image; only local build outputs are left out.
+mayhem/build/
+*.o
+*.a
+ctrf-report.json

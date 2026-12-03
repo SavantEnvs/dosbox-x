@@ -1,0 +1,9 @@
+project: savantenvs/dosbox-x
+target: fuzz_qcow2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_qcow2/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_qcow2
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","method":"memory.read","params":{"address":"0x1000","length":16}}
