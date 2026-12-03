@@ -1,0 +1,11 @@
+project: savantenvs/dosbox-x
+target: fuzz_chd
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_chd/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_chd
+    libfuzzer: true
+    timeout: 5
+    # Every seed CHD is 12-43 KB; Mayhem's 8192-byte default would truncate them all.
+    max_length: 65536

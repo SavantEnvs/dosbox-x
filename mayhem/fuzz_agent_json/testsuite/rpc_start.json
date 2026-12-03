@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":"start","method":"session.start","params":{"target":{"command":"AGENTFIX.COM","arguments":[]},"mounts":[{"drive":"C","host_path":"tests/agent/runtime"}],"break_at":"entry"}}
